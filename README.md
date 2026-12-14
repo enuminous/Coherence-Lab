@@ -1,5 +1,8 @@
 # Coherence-Lab — MCO-001
 
+[Complete research network](https://github.com/enuminous/Observatory/blob/main/RESEARCH_NETWORK.md) · [Observe Unity Observatory](https://enuminous.github.io/Observatory/)
+
+
 **Monolithic Coherence Observatory** is a reproducible synthetic benchmark for comparing an EFMW-inspired candidate monitor with conventional anomaly monitors and explicit safety rules in AI introduction-workflow histories.
 
 **Research status:** exploratory synthetic prototype, not validation of EFMW physics, human memory mechanisms, production AI assurance, or commercial effectiveness.
